@@ -1,5 +1,5 @@
 ---
-title: 誠實面對自己系列2: 人際關係與頻率
+title: 誠實面對自己系列2：人際關係與頻率
 comments: true
 date: 2026-12-07 00:22:00
 description:
