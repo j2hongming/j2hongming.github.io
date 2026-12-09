@@ -10,23 +10,23 @@ tags:
 
 ## 幾件事
 ### BlogBlog同樂會
-在送出12月的投稿{% post_link practicing-social-skills-and-interpersonal-distance '誠實面對自己系列2：人際關係與頻率' %}後，算是完成了收集2026[BlogBlog同樂會](/tags/BlogBlog同樂會/)的小小願望。
+在送出12月的投稿<{% post_link practicing-social-skills-and-interpersonal-distance '誠實面對自己系列2：人際關係與頻率' %}>後，算是完成了收集2026[BlogBlog同樂會](/tags/BlogBlog同樂會/)的小小願望。
 
-個人較喜歡的一篇是 {% post_link ramen-in-mariposa '馬里波薩吃一碗拉麵' %}，原因是有記得旅途中的小故事並寫下來，讓自己脫離無聊怪的範圍稍微遠一點。喜歡的附圖是{% post_link ideal-daily-life '我的理想日常' %}內這個風格的圖，每次看都覺得有趣XD。第一篇在手機上完成的部落格文章：{% post_link productivity-from-chef-to-intentional-living '針對生產力的一些想法' %}，是調整了發文流程的成果。
+個人較喜歡的一篇是 <{% post_link ramen-in-mariposa '馬里波薩吃一碗拉麵' %}>，原因是有記得旅途中的小故事並寫下來，讓自己脫離無聊怪的範圍稍微遠一點。喜歡的附圖是<{% post_link ideal-daily-life '我的理想日常' %}>內這個風格的圖，每次看都覺得有趣XD。第一篇在手機上完成的部落格文章：<{% post_link productivity-from-chef-to-intentional-living '針對生產力的一些想法' %}>，是調整了發文流程的成果。
 
-同樂會的投稿文章是點，引導我試著去寫下[其他生活體驗文章](/archives/2026/)形成了線，因為這些緣分影響了 {% post_link lucky-blog-giveaway '物理世界中的良善反饋' %}形成了面。
+同樂會的投稿文章是每一個不同的點，引導我試著去寫下[其他生活體驗文章](/archives/2026/)形成了線，因為這些緣分影響了 {% post_link lucky-blog-giveaway '物理世界中的良善反饋' %}形成了面。
 
 ### 好的衝擊
 和太太一起去上體適能課程，{% post_link first-weight-training-experience '體能' %}、柔軟度、全身協調性這三個部份，自己目前都很不足XD，算是見識到久坐上班族的實際影響了。過程中，太太針對自己身體發力的掌握度比我好很多，由衷佩服，背後其實是因為她先前有段時間持續每個禮拜一次重訓和一次跳舞的經驗與努力。
 
-{% post_link wisdom-tooth-extraction-experience '上排左側智齒' %}困擾了我好一陣子，總算在專門的口腔外科協助下處理掉它，放下心中一塊石頭。買了{% post_link purchasing-my-first-domain-on-porkbun '個人網域' %}也遇到{% post_link warm-hearted-moments-on-commute '善良的人事物' %}，覺得開心。取得CKA認證，放下心中另一塊石頭，過程中也受惠於很多很好的資源，其中一個是[我考過 CKA 了（2025） | 資工小廢物 - JN](https://blog.giveanornot.com/cka/)，有沒有發現有點眼熟XD
+困擾了我好一陣子的{% post_link wisdom-tooth-extraction-experience '上排左側智齒' %}，總算在專門的口腔外科協助下處理掉它，放下心中一塊石頭。買了{% post_link purchasing-my-first-domain-on-porkbun '個人網域' %}也遇到{% post_link warm-hearted-moments-on-commute '善良的人事物' %}，覺得開心。取得CKA認證，放下心中另一塊石頭，過程中也受惠於很多很好的資源，其中一個是[我考過 CKA 了（2025） | 資工小廢物 - JN](https://blog.giveanornot.com/cka/)，有沒有發現有點眼熟XD
 
 ### Now和Timeline
-啟用了[Now]((/now/))和[Timeline](memos/2026/)
+啟用了[Now](/now/)和[Timeline](/memos/2026/)
 
 Now頁面上次更新時間是2026/08/03，基本上已經長草了，但有幫助我找出一些資訊可以填寫這一篇的內容。此外，它其實是誠實面對自己的最好的練習，只是我潛意識可能在逃避，所以草越長越高了XD
 
-Timeline主要目標是滿足自己一些零碎且片段的想法或OS跑出來時可以快速紀錄，達成如同推特的目的且不失去社群的分享慾望。如同{% post_link blog-single-source-of-truth '讓社群媒體(SNS)成為部落格的下游]' %}所述
+Timeline主要目標是滿足自己一些零碎且片段的想法或OS跑出來時可以快速紀錄，達成如同推特的目的且不失去社群的分享慾望。如同{% post_link blog-single-source-of-truth '讓社群媒體(SNS)成為部落格的下游' %}所述
 
 > 因此，部落格是我的單一資料來源（single point of truth)
 > 現在更新Timeline後，透過購買Twitter API額度和GitHub actions 的幫忙，Twitter 上過一會兒就會自動出現一樣的文字。
@@ -34,8 +34,8 @@ Timeline主要目標是滿足自己一些零碎且片段的想法或OS跑出來�
 ## 讚讚清單
 
 ### 好物
-Garmin Forrunner 165: 續航很好，內建悠遊卡很方便
-j2hongming.com的domain
+- Garmin Forrunner 165: 續航很好，內建悠遊卡很方便
+- j2hongming.com的domain
 
 ### 節目
 
